@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20Site-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/microsim-search/)
 [![ItemsJS](https://img.shields.io/badge/Search-ItemsJS-green)](https://github.com/itemsapi/itemsjs)
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
@@ -52,6 +53,7 @@ cd search-microsims
 
 ```bash
 pip install mkdocs mkdocs-material requests
+pip install zensical
 ```
 
 ### Crawl MicroSim Metadata
@@ -71,15 +73,16 @@ python3 src/analyze-missing-metadata.py
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Open your browser to `http://127.0.0.1:8000/microsim-search/`
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ## Repository Structure
 
@@ -136,6 +139,7 @@ This work is licensed under the [Creative Commons Attribution-NonCommercial-Shar
 - **[ItemsJS](https://github.com/itemsapi/itemsjs)** - Lightweight faceted search engine
 - **[MkDocs](https://www.mkdocs.org/)** - Static site generator
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Beautiful theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[Claude AI](https://claude.ai)** by Anthropic - AI-assisted development
 - **[GitHub Pages](https://pages.github.com/)** - Free hosting
 
