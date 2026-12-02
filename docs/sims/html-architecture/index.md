@@ -1,7 +1,7 @@
 ---
 title: MicroSim HTML Architecture
 description: Interactive diagram showing the structure of a MicroSim's main.html file including head, body, scripts, and how components work together
-image: /sims/html-architecture/html-architecture.png
+image: sims/html-architecture/html-architecture.png
 quality_score: 85
 ---
 

@@ -81,7 +81,7 @@ Look for:
 
 ## Related Resources
 
-- [Faceted Search](../search/demo.md) - Search MicroSims by filters
+- [Faceted Search](../search/demo.html) - Search MicroSims by filters
 - [Similar MicroSims Finder](../sims/list-similar-microsim/index.md) - Find similar MicroSims for any given URL
 - [Metadata Quality Report](microsim-metrics.md) - Quality metrics for MicroSim metadata
 

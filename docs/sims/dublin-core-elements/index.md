@@ -2,7 +2,7 @@
 title: Dublin Core Elements
 description: Interactive infographic showing the 15 Dublin Core metadata elements organized into three categories - Content, Intellectual Property, and Instantiation - with hover tooltips and click-to-expand descriptions.
 quality_score: 90
-image: /sims/dublin-core-elements/dublin-core-elements.png
+image: sims/dublin-core-elements/dublin-core-elements.png
 og:image: /sims/dublin-core-elements/dublin-core-elements.png
 twitter:image: /sims/dublin-core-elements/dublin-core-elements.png
 social:
@@ -76,4 +76,4 @@ Have students create complete Dublin Core metadata for a MicroSim they've develo
 - [Dublin Core Metadata Initiative (DCMI)](https://www.dublincore.org/)
 - [Dublin Core Element Set Documentation](https://www.dublincore.org/specifications/dublin-core/dces/)
 - [Using Dublin Core](https://www.dublincore.org/specifications/dublin-core/usageguide/)
-- [MicroSim Metadata Schema](../../microsim-schema/)
+- [MicroSim Metadata Schema](../../microsim-schema.md)

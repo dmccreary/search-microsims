@@ -1,7 +1,7 @@
 ---
 title: Faceted Search Simulator
 description: Interactive demonstration of faceted filtering for MicroSim discovery with multiple filter dimensions and real-time result updates
-image: /sims/faceted-search-simulator/faceted-search-simulator.png
+image: sims/faceted-search-simulator/faceted-search-simulator.png
 og:image: /sims/faceted-search-simulator/faceted-search-simulator.png
 twitter:image: /sims/faceted-search-simulator/faceted-search-simulator.png
 quality_score: 89

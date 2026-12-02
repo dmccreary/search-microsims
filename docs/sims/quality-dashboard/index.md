@@ -1,7 +1,7 @@
 ---
 title: Collection Quality Dashboard
 description: Multi-panel dashboard for assessing MicroSim collection quality with metrics on subject distribution, quality scores, grade coverage, and field completeness
-image: quality-dashboard.png
+image: sims/quality-dashboard/quality-dashboard.png
 quality_score: 89
 ---
 

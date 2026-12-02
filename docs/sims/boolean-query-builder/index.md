@@ -1,7 +1,7 @@
 ---
 title: Boolean Query Builder
 description: Interactive tool for constructing boolean search queries with AND, OR, NOT operators and Venn diagram visualization
-image: /sims/boolean-query-builder/boolean-query-builder.png
+image: sims/boolean-query-builder/boolean-query-builder.png
 og:image: /sims/boolean-query-builder/boolean-query-builder.png
 twitter:image: /sims/boolean-query-builder/boolean-query-builder.png
 quality_score: 86

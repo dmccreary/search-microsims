@@ -1,7 +1,7 @@
 ---
 title: Subject Hierarchy Taxonomy Explorer
 description: Interactive visualization showing hierarchical relationships between subject disciplines, domains, and topics for Dublin Core metadata classification
-image: subject-taxonomy-explorer.png
+image: sims/subject-taxonomy-explorer/subject-taxonomy-explorer.png
 quality_score: 85
 bloom_level: understand
 bloom_verb: classify

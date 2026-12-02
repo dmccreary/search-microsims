@@ -1,7 +1,7 @@
 ---
 title: Information Retrieval Pipeline
 description: Interactive visualization showing the five stages of search - from user query through processing, index lookup, matching, ranking, to results display
-image: /sims/ir-pipeline/ir-pipeline.png
+image: sims/ir-pipeline/ir-pipeline.png
 og:image: /sims/ir-pipeline/ir-pipeline.png
 twitter:image: /sims/ir-pipeline/ir-pipeline.png
 quality_score: 85

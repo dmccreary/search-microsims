@@ -1,7 +1,7 @@
 ---
 title: Button State Design
 description: Interactive grid showing button types (Primary, Secondary, Toggle, Destructive) and their visual states (Normal, Hover, Active, Disabled)
-image: /sims/button-states/button-states.png
+image: sims/button-states/button-states.png
 og:image: /sims/button-states/button-states.png
 twitter:image: /sims/button-states/button-states.png
 quality_score: 85

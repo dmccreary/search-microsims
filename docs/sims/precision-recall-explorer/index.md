@@ -1,7 +1,7 @@
 ---
 title: Precision-Recall Trade-off Explorer
 description: Interactive Venn diagram visualization demonstrating how search specificity affects precision and recall metrics with real-time calculation
-image: /sims/precision-recall-explorer/precision-recall-explorer.png
+image: sims/precision-recall-explorer/precision-recall-explorer.png
 og:image: /sims/precision-recall-explorer/precision-recall-explorer.png
 twitter:image: /sims/precision-recall-explorer/precision-recall-explorer.png
 quality_score: 88

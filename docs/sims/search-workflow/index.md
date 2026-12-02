@@ -1,7 +1,6 @@
 ---
 title: MicroSim Search Application Workflow
 description: Interactive workflow diagram showing the complete data pipeline for the MicroSim faceted search system, from crawling GitHub repositories to serving web applications.
-image: /sims/search-workflow/main.html
 quality_score: 85
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: Repository Discovery Flow
 description: Interactive funnel diagram showing how repositories are filtered through multiple stages to identify MicroSim collections
-image: repo-discovery-flow.png
+image: sims/repo-discovery-flow/repo-discovery-flow.png
 quality_score: 87
 ---
 

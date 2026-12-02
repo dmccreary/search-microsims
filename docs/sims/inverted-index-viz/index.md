@@ -1,7 +1,7 @@
 ---
 title: Inverted Index Visualizer
 description: Interactive visualization showing how inverted indexes enable fast search by mapping terms to document IDs
-image: /sims/inverted-index-viz/inverted-index-viz.png
+image: sims/inverted-index-viz/inverted-index-viz.png
 og:image: /sims/inverted-index-viz/inverted-index-viz.png
 twitter:image: /sims/inverted-index-viz/inverted-index-viz.png
 quality_score: 87

@@ -1,7 +1,7 @@
 ---
 title: Vector Space Visualization
 description: Interactive 2D scatter plot showing how embeddings position similar items near each other
-image: /sims/vector-space-viz/vector-space-viz.png
+image: sims/vector-space-viz/vector-space-viz.png
 og:image: /sims/vector-space-viz/vector-space-viz.png
 twitter:image: /sims/vector-space-viz/vector-space-viz.png
 quality_score: 85

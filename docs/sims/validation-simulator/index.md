@@ -1,7 +1,7 @@
 ---
 title: Validation Feedback Simulator
 description: Interactive p5.js MicroSim where students read schema validation feedback for MicroSim metadata, locate each error in a JSON editor, and correct the document until it is valid.
-image: /sims/validation-simulator/validation-simulator.png
+image: sims/validation-simulator/validation-simulator.png
 og:image: /sims/validation-simulator/validation-simulator.png
 twitter:image: /sims/validation-simulator/validation-simulator.png
 social:

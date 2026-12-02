@@ -2,7 +2,7 @@
 title: Interaction Feedback Loop
 description: Animated diagram showing how interactive learning creates a cognitive feedback cycle between student, MicroSim, and brain processing.
 quality_score: 90
-image: /sims/interaction-feedback-loop/interaction-feedback-loop.png
+image: sims/interaction-feedback-loop/interaction-feedback-loop.png
 og:image: /sims/interaction-feedback-loop/interaction-feedback-loop.png
 twitter:image: /sims/interaction-feedback-loop/interaction-feedback-loop.png
 social:

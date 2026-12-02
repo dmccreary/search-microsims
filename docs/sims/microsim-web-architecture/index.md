@@ -2,7 +2,7 @@
 title: MicroSim Web Architecture
 description: Technical diagram showing how MicroSims are embedded in web pages using iframes, with animated HTTP request/response flow.
 quality_score: 90
-image: /sims/microsim-web-architecture/microsim-web-architecture.png
+image: sims/microsim-web-architecture/microsim-web-architecture.png
 og:image: /sims/microsim-web-architecture/microsim-web-architecture.png
 twitter:image: /sims/microsim-web-architecture/microsim-web-architecture.png
 social:

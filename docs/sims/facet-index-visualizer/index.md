@@ -1,7 +1,7 @@
 ---
 title: Facet Index Visualizer
 description: Interactive visualization showing how facet selections create set intersections for fast filtering
-image: /sims/facet-index-visualizer/facet-index-visualizer.png
+image: sims/facet-index-visualizer/facet-index-visualizer.png
 og:image: /sims/facet-index-visualizer/facet-index-visualizer.png
 twitter:image: /sims/facet-index-visualizer/facet-index-visualizer.png
 quality_score: 86

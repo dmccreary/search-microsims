@@ -1,7 +1,7 @@
 ---
 title: Ranking Score Visualizer
 description: Interactive visualization showing how different ranking signals combine to determine search result order with adjustable weights
-image: /sims/ranking-visualizer/ranking-visualizer.png
+image: sims/ranking-visualizer/ranking-visualizer.png
 og:image: /sims/ranking-visualizer/ranking-visualizer.png
 twitter:image: /sims/ranking-visualizer/ranking-visualizer.png
 quality_score: 87

@@ -1,7 +1,7 @@
 ---
 title: Completeness Score Calculator
 description: Interactive p5.js MicroSim where students check off metadata fields and see how required, recommended, and optional field weights change the weighted and unweighted completeness score.
-image: /sims/completeness-calculator/completeness-calculator.png
+image: sims/completeness-calculator/completeness-calculator.png
 og:image: /sims/completeness-calculator/completeness-calculator.png
 twitter:image: /sims/completeness-calculator/completeness-calculator.png
 social:

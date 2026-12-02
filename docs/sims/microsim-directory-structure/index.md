@@ -1,7 +1,7 @@
 ---
 title: MicroSim Directory Structure
 description: Interactive diagram showing the standard file organization for MicroSim packages including index.md, main.html, style.css, script.js, data.json, and metadata.json files
-image: /sims/microsim-directory-structure/microsim-directory-structure.png
+image: sims/microsim-directory-structure/microsim-directory-structure.png
 quality_score: 85
 ---
 

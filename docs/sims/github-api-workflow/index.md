@@ -1,7 +1,7 @@
 ---
 title: GitHub API Workflow
 description: Interactive flowchart showing the sequence of GitHub API calls needed to discover and extract MicroSim metadata from repositories
-image: github-api-workflow.png
+image: sims/github-api-workflow/github-api-workflow.png
 quality_score: 86
 ---
 

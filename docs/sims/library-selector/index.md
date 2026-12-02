@@ -1,7 +1,7 @@
 ---
 title: Library Selector
 description: Interactive decision tree to help select the right JavaScript visualization library for different needs - p5.js, Chart.js, Plotly, vis-network, Leaflet, Mermaid
-image: /sims/library-selector/library-selector.png
+image: sims/library-selector/library-selector.png
 og:image: /sims/library-selector/library-selector.png
 twitter:image: /sims/library-selector/library-selector.png
 quality_score: 88

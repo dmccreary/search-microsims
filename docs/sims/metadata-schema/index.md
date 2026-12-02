@@ -1,7 +1,7 @@
 ---
 title: Metadata Schema Structure
 description: Interactive diagram showing the hierarchical structure of metadata.json with Dublin Core, educational, pedagogical, technical, and search sections
-image: /sims/metadata-schema/metadata-schema.png
+image: sims/metadata-schema/metadata-schema.png
 quality_score: 85
 ---
 

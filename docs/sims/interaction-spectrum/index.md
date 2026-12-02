@@ -1,7 +1,7 @@
 ---
 title: Interaction Spectrum
 description: Interactive visualization showing MicroSim interaction levels from Passive to High, with draggable classification quiz
-image: /sims/interaction-spectrum/interaction-spectrum.png
+image: sims/interaction-spectrum/interaction-spectrum.png
 og:image: /sims/interaction-spectrum/interaction-spectrum.png
 twitter:image: /sims/interaction-spectrum/interaction-spectrum.png
 quality_score: 85

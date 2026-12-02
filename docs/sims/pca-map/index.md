@@ -1,7 +1,7 @@
 ---
 title: MicroSim Similarity Map
 description: An interactive 2D visualization of MicroSim semantic embeddings using Principal Component Analysis (PCA) dimensionality reduction, showing clusters by subject area.
-image: /sims/pca-map/pca-map.jpg
+image: sims/pca-map/pca-map.jpg
 og:image: /sims/pca-map/pca-map.jpg
 quality_score: 95
 ---

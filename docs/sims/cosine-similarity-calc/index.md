@@ -1,7 +1,7 @@
 ---
 title: Cosine Similarity Calculator
 description: Interactive calculator showing how cosine similarity measures the angle between vectors
-image: /sims/cosine-similarity-calc/cosine-similarity-calc.png
+image: sims/cosine-similarity-calc/cosine-similarity-calc.png
 og:image: /sims/cosine-similarity-calc/cosine-similarity-calc.png
 twitter:image: /sims/cosine-similarity-calc/cosine-similarity-calc.png
 quality_score: 88

@@ -1,7 +1,7 @@
 ---
 title: ItemsJS API Explorer
 description: Interactive explorer showing how to construct and execute ItemsJS search queries
-image: /sims/itemsjs-explorer/itemsjs-explorer.png
+image: sims/itemsjs-explorer/itemsjs-explorer.png
 og:image: /sims/itemsjs-explorer/itemsjs-explorer.png
 twitter:image: /sims/itemsjs-explorer/itemsjs-explorer.png
 quality_score: 84

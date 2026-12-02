@@ -1,7 +1,7 @@
 ---
 title: JSON Syntax Validator
 description: Interactive p5.js MicroSim where students type or load JSON, see the first syntax error underlined with its line and column, and apply the suggested fix until the document is valid.
-image: /sims/json-syntax-validator/json-syntax-validator.png
+image: sims/json-syntax-validator/json-syntax-validator.png
 og:image: /sims/json-syntax-validator/json-syntax-validator.png
 twitter:image: /sims/json-syntax-validator/json-syntax-validator.png
 social:

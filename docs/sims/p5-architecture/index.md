@@ -1,7 +1,7 @@
 ---
 title: p5.js Architecture
 description: Step-through flowchart showing p5.js program execution model - setup runs once, draw loops continuously, event handlers trigger on user interaction
-image: /sims/p5-architecture/p5-architecture.png
+image: sims/p5-architecture/p5-architecture.png
 og:image: /sims/p5-architecture/p5-architecture.png
 twitter:image: /sims/p5-architecture/p5-architecture.png
 quality_score: 88

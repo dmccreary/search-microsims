@@ -2,7 +2,7 @@
 title: MicroSim Search Workflow
 description: Infographic showing the four-stage workflow from teacher need to MicroSim discovery through faceted search.
 quality_score: 90
-image: /sims/microsim-search-workflow/microsim-search-workflow.png
+image: sims/microsim-search-workflow/microsim-search-workflow.png
 og:image: /sims/microsim-search-workflow/microsim-search-workflow.png
 twitter:image: /sims/microsim-search-workflow/microsim-search-workflow.png
 social:

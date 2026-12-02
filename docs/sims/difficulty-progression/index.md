@@ -2,7 +2,7 @@
 title: Difficulty Level Progression
 description: Side-by-side comparison of beginner and intermediate pendulum simulations showing how the same concept can be presented with different levels of control complexity.
 quality_score: 90
-image: /sims/difficulty-progression/difficulty-progression.png
+image: sims/difficulty-progression/difficulty-progression.png
 og:image: /sims/difficulty-progression/difficulty-progression.png
 twitter:image: /sims/difficulty-progression/difficulty-progression.png
 social:

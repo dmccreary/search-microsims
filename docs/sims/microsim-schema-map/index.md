@@ -1,7 +1,7 @@
 ---
 title: MicroSim Schema Structure Map
 description: Interactive vis-network map of the MicroSim metadata schema showing its eight sections, their key fields, which fields are required, and the dependencies between sections.
-image: /sims/microsim-schema-map/microsim-schema-map.png
+image: sims/microsim-schema-map/microsim-schema-map.png
 og:image: /sims/microsim-schema-map/microsim-schema-map.png
 twitter:image: /sims/microsim-schema-map/microsim-schema-map.png
 social:

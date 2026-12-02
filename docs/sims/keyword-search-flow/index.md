@@ -1,7 +1,7 @@
 ---
 title: Keywords to Search Results Flow
 description: Step-through visualization showing how user search queries are processed through tokenization, keyword matching, and ranking to produce ordered MicroSim results.
-image: /sims/keyword-search-flow/keyword-search-flow.png
+image: sims/keyword-search-flow/keyword-search-flow.png
 og:image: /sims/keyword-search-flow/keyword-search-flow.png
 twitter:image: /sims/keyword-search-flow/keyword-search-flow.png
 quality_score: 90

@@ -1,7 +1,7 @@
 ---
 title: JSON Object Structure Visualizer
 description: Interactive vis-network MicroSim that turns any JSON document into a left-to-right tree so students can see how objects, arrays, and values nest inside each other.
-image: /sims/json-object-visualizer/json-object-visualizer.png
+image: sims/json-object-visualizer/json-object-visualizer.png
 og:image: /sims/json-object-visualizer/json-object-visualizer.png
 twitter:image: /sims/json-object-visualizer/json-object-visualizer.png
 social:

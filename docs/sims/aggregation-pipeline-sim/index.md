@@ -1,7 +1,7 @@
 ---
 title: Aggregation Pipeline Simulator
 description: Interactive simulation of a data aggregation pipeline processing MicroSim metadata through normalization, deduplication, validation, and enrichment stages
-image: aggregation-pipeline-sim.png
+image: sims/aggregation-pipeline-sim/aggregation-pipeline-sim.png
 quality_score: 88
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: Coverage Applications Map
 description: Interactive world map showing how the Dublin Core Coverage element applies to region-specific educational content
-image: coverage-world-map.png
+image: sims/coverage-world-map/coverage-world-map.png
 quality_score: 85
 ---
 

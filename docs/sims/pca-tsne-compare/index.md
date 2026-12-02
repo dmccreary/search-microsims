@@ -1,7 +1,7 @@
 ---
 title: PCA vs t-SNE Comparison
 description: Side-by-side comparison of PCA and t-SNE dimensionality reduction techniques
-image: /sims/pca-tsne-compare/pca-tsne-compare.png
+image: sims/pca-tsne-compare/pca-tsne-compare.png
 og:image: /sims/pca-tsne-compare/pca-tsne-compare.png
 twitter:image: /sims/pca-tsne-compare/pca-tsne-compare.png
 quality_score: 86

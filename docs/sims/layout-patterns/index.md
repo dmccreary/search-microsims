@@ -1,7 +1,7 @@
 ---
 title: Layout Patterns
 description: Interactive gallery showing Fixed, Two-Panel, and Three-Panel MicroSim layout patterns with live examples and comparison table
-image: /sims/layout-patterns/layout-patterns.png
+image: sims/layout-patterns/layout-patterns.png
 og:image: /sims/layout-patterns/layout-patterns.png
 twitter:image: /sims/layout-patterns/layout-patterns.png
 quality_score: 88

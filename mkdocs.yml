@@ -66,6 +66,7 @@ nav:
       - MicroSim PCA Map: sims/pca-map/index.md
       - Similarity Map: reports/micros-similarity-map.md
       - Pedagogical Distribution: reports/pedagogical-distribution.md
+      - Duplicate MicroSims: reports/duplicate-microsims.md
   
   - MicroSims:
     - List of MicroSims: sims/index.md
@@ -150,6 +151,7 @@ nav:
       - Glossary Quality Report: learning-graph/glossary-quality-report.md
       - FAQ Quality Report: learning-graph/faq-quality-report.md
       - Quiz Generation Report: learning-graph/quiz-generation-report.md
+      - Chapter Metrics: learning-graph/chapter-metrics.md
 
   - Prompts:
       - Add Missing Metadata: prompts/add-missing-metadata.md
@@ -157,6 +159,8 @@ nav:
       - Chapter Content Generation: prompts/chapter-content-generation.md
       - Generate MicroSims for Each Chapter: prompts/generate-microsims-for-each-chapter.md
       - List Similar MicroSims: prompts/list-similar-microsims.md
+      - Cover Image: prompts/cover-image.md
+      - Generate MicroSim Using Similar Templates: prompts/generate-microsim-using-similar-templates.md
  
   - FAQ: faq.md
   - Glossary: glossary.md
@@ -167,6 +171,8 @@ nav:
  
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   extra_css:
     - styles/custom.css
   logo: img/logo.png
@@ -189,6 +195,8 @@ theme:
 plugins:
   - search
 #  - social
+hooks:
+  - hooks/mkdocs_serve_warning.py
 markdown_extensions:
   - md_in_html
   - admonition

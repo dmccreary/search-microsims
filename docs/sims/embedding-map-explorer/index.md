@@ -1,7 +1,7 @@
 ---
 title: Embedding Map Explorer
 description: Interactive exploration of MicroSim collection organized by semantic similarity
-image: /sims/embedding-map-explorer/embedding-map-explorer.png
+image: sims/embedding-map-explorer/embedding-map-explorer.png
 og:image: /sims/embedding-map-explorer/embedding-map-explorer.png
 twitter:image: /sims/embedding-map-explorer/embedding-map-explorer.png
 quality_score: 90

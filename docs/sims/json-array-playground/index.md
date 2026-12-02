@@ -1,7 +1,7 @@
 ---
 title: Array Operations Playground
 description: Interactive p5.js MicroSim where students add, remove, reorder, and nest JSON array elements shown as connected boxes while the matching JSON text updates live.
-image: /sims/json-array-playground/json-array-playground.png
+image: sims/json-array-playground/json-array-playground.png
 og:image: /sims/json-array-playground/json-array-playground.png
 twitter:image: /sims/json-array-playground/json-array-playground.png
 social:

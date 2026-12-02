@@ -1,7 +1,7 @@
 ---
 title: Similarity Score Interface Demo
 description: Compare different ways to display similarity scores in user interfaces
-image: /sims/similarity-score-demo/similarity-score-demo.png
+image: sims/similarity-score-demo/similarity-score-demo.png
 og:image: /sims/similarity-score-demo/similarity-score-demo.png
 twitter:image: /sims/similarity-score-demo/similarity-score-demo.png
 quality_score: 82

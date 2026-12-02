@@ -1,7 +1,7 @@
 ---
 title: KNN Visualizer
 description: Interactive visualization of K-nearest neighbors algorithm in 2D embedding space
-image: /sims/knn-visualizer/knn-visualizer.png
+image: sims/knn-visualizer/knn-visualizer.png
 og:image: /sims/knn-visualizer/knn-visualizer.png
 twitter:image: /sims/knn-visualizer/knn-visualizer.png
 quality_score: 87

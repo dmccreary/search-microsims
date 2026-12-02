@@ -2,7 +2,7 @@
 title: Faceted Classification
 description: Interactive demonstration of multi-dimensional classification showing how faceted search filters combine to narrow results across Subject, Grade Level, Difficulty, and Type dimensions.
 quality_score: 90
-image: /sims/faceted-classification/faceted-classification.png
+image: sims/faceted-classification/faceted-classification.png
 og:image: /sims/faceted-classification/faceted-classification.png
 twitter:image: /sims/faceted-classification/faceted-classification.png
 social:
@@ -106,5 +106,5 @@ Each item has varied combinations of Grade Level, Difficulty, and Type to demons
 ## References
 
 - [Faceted Search (Wikipedia)](https://en.wikipedia.org/wiki/Faceted_search)
-- [Chapter 7: Faceted Search](../../chapters/07-faceted-search-client-side/)
+- [Chapter 7: Faceted Search](../../chapters/07-faceted-search-client-side/index.md)
 - [ItemsJS - Client-Side Faceted Search](https://itemsjs.com/)

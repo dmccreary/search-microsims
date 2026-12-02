@@ -1,7 +1,7 @@
 ---
 title: Client-Side Search Architecture
 description: Interactive diagram showing data flow from static server through browser components to user in client-side search systems
-image: /sims/client-side-architecture/client-side-architecture.png
+image: sims/client-side-architecture/client-side-architecture.png
 og:image: /sims/client-side-architecture/client-side-architecture.png
 twitter:image: /sims/client-side-architecture/client-side-architecture.png
 quality_score: 86
